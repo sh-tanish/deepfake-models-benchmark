@@ -1,0 +1,2 @@
+num_samples,class_0_count,class_1_count,accuracy,precision_binary,recall_binary,f1_binary,precision_macro,recall_macro,f1_macro,roc_auc,average_precision,matthews_corrcoef,cohen_kappa,log_loss,brier_score,true_negatives,false_positives,false_negatives,true_positives
+1068,535,533,0.8689138576779026,0.8686679174484052,0.8686679174484052,0.8686679174484052,0.8689133979765391,0.8689133979765391,0.8689133979765391,0.9485157195209624,0.9473410338733435,0.7378267959530781,0.7378267959530782,0.2942772028572391,0.09061785705433283,465,70,70,463
